@@ -1,4 +1,4 @@
-# rAedesSim
+# rAedesSim <img src="man/figures/logo.png" align="right" height="139" alt="rAedesSim logo" />
 R package for population mosquito modeling Progetto REDLAV IBIMET CNR ASL2 Lucca 
 
 
