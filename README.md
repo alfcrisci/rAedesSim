@@ -1,4 +1,6 @@
 # rAedesSim <img src="man/figures/logo.png" align="right" height="139" alt="rAedesSim logo" />
+
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24746332.svg)](https://doi.org/10.5281/zenodo.24746332)
 R package for population mosquito modeling Progetto REDLAV IBIMET CNR ASL2 Lucca 
 
 
